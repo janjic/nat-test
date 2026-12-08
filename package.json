@@ -2,15 +2,19 @@
   "name": "nat-test",
   "version": "0.1.0",
   "private": true,
-  "description": "Checks whether two agents on different networks can open a direct, encrypted peer-to-peer connection through Hyperswarm.",
+  "description": "Checks whether two agents on different networks can open a direct, encrypted peer-to-peer connection, with Hyperswarm or with Node built-ins only.",
   "type": "module",
   "engines": {
-    "node": ">=20"
+    "node": ">=22"
   },
   "scripts": {
     "invite": "node src/invite.mjs",
     "peer": "node src/peer.mjs",
-    "selftest": "node src/selftest.mjs"
+    "selftest": "node src/selftest.mjs",
+    "raw:server": "node src/raw/server.mjs",
+    "raw:invite": "node src/raw/invite.mjs",
+    "raw:peer": "node src/raw/peer.mjs",
+    "raw:selftest": "node src/raw/selftest.mjs"
   },
   "dependencies": {
     "hyperdht": "6.37.0",

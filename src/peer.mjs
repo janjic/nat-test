@@ -2,7 +2,7 @@
 // Exit code 0: a team peer exchanged messages with its partner, or a stranger
 // stayed unconnected. Exit code 1: the expected outcome did not happen in time.
 import Hyperswarm from 'hyperswarm'
-import { decode } from './invite-code.mjs'
+import { decode } from './codec.mjs'
 import DHT from 'hyperdht'
 
 const PINGS = 3

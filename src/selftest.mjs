@@ -3,7 +3,8 @@
 import { spawn } from 'node:child_process'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { createInvites, encode } from './invite-code.mjs'
+import { encode } from './codec.mjs'
+import { createInvites } from './invite-code.mjs'
 
 const peer = path.join(path.dirname(fileURLToPath(import.meta.url)), 'peer.mjs')
 const invites = createInvites()

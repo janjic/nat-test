@@ -1,5 +1,6 @@
 // Prints the three invite codes of one test run: team peers A and B, and stranger C.
-import { createInvites, encode } from './invite-code.mjs'
+import { encode } from './codec.mjs'
+import { createInvites } from './invite-code.mjs'
 
 const invites = createInvites()
 
